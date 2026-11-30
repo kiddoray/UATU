@@ -9,6 +9,10 @@
 
 Official repository for **"What if ...? Interventional Resimulation of Physical Interactions from Video"**.
 
+<p align="center">
+  <img src="assets/teaser.png" alt="UATU teaser" width="100%">
+</p>
+
 **UATU** (**U**nfold **A**lternative Fu**tu**res) is an end-to-end video framework for interventional resimulation of physical interactions. Conditioned on an observed video clip or an image, UATU generates alternative physical outcomes under 3D force perturbations and counterfactual object removals, and re-renders dynamic multi-object scenes from novel camera viewpoints without test-time 3D reconstruction or external physics engines.
 
 ## TODO
