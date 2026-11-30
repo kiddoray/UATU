@@ -7,7 +7,7 @@
 
 ---
 
-Official repository for **"What if ...? Interventional Resimulation of Physical Interactions from Video"**.
+<!-- Official repository for **"What if ...? Interventional Resimulation of Physical Interactions from Video"**. -->
 
 <p align="center">
   <img src="assets/teaser.png" alt="UATU teaser" width="100%">
