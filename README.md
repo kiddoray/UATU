@@ -20,8 +20,11 @@
 ## TODO
 
 - [ ] Release the data tetrad
-- [ ] Release the simulation code
+- [x] Release the simulation code
 - [ ] Release the model weights
+
+## Scene Simulation
+To replicate all the scenarios reported in the paper and more extended scenarios, please refer to [UATU-Prism](https://github.com/kiddoray/UATU-Prism).
 
 <!-- ## Contact
 
